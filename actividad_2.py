@@ -1,18 +1,10 @@
-# ============================================================
 #  ACTIVIDAD 2: Calculadora de Notas
-#  Tema: Operadores y Expresiones
-#  Programa: ADSO - SENA
-# ============================================================
 
-# -----------------------------------------------------------
-# PASO 1: Solicitar las tres calificaciones al usuario
-# Usamos float() para convertir el texto que devuelve input()
-# a un número decimal, ya que las notas pueden tener decimales.
-# -----------------------------------------------------------
 print("=" * 45)
 print("       CALCULADORA DE NOTAS - SENA ADSO")
 print("=" * 45)
 
+# PASO 1: Solicitar las calificaciones al usuario
 nota1 = float(input("\nIngresa la calificación del Parcial 1: "))
 nota2 = float(input("Ingresa la calificación del Parcial 2: "))
 nota3 = float(input("Ingresa la calificación del Parcial 3: "))
@@ -65,3 +57,4 @@ else:
     print(f"  Estado:             ❌ NO APROBADO")
 
 print("=" * 45)
+

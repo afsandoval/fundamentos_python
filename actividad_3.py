@@ -1,8 +1,4 @@
-# ============================================================
 #  ACTIVIDAD 3: Clasificador de IMC
-#  Tema: Estructuras de Control Condicional (if / elif / else)
-#  Programa: ADSO - SENA
-# ============================================================
 
 print("=" * 48)
 print("     CLASIFICADOR DE ÍNDICE DE MASA CORPORAL")
